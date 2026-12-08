@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>WEOWNUS studio | 작곡·믹싱·마스터링</title>
+<meta name="claude:search" content="서울 양재동의 음악 제작 스튜디오 WEOWNUS studio의 소개 및 포트폴리오 홈페이지입니다. 상업음반, 광고음악, 아이돌 음원, 영화음악과 폴리 사운드, 동요, 개인 레슨을 안내하고 유튜브 작업물 링크와 문자 문의 폼이 있습니다. 사선으로 겹친 거대한 배경 파티션이 특징입니다.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#E9E6F2; --p1:#F4F2FA; --p2:#DAD5EA; --p3:#C6BDEA; --p4:#3B2A8F;
+  --ink:#1B1F3B; --muted:#51556F; --line:#BDB8D2; --accent:#6C4BFF; --on-accent:#fff; --on-p4:#fff;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#131428;--p1:#1E2040;--p2:#262950;--p3:#34386A;--p4:#4B3FB0;--ink:#ECEBFA;--muted:#A3A6C4;--line:#33365C;--accent:#9A83FF;--on-accent:#15162A;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#131428;--p1:#1E2040;--p2:#262950;--p3:#34386A;--p4:#4B3FB0;--ink:#ECEBFA;--muted:#A3A6C4;--line:#33365C;--accent:#9A83FF;--on-accent:#15162A;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;filter:drop-shadow(0 0 22px rgba(0,0,0,.14))}
+.bg i{position:absolute;inset:0}
+.bg i:nth-child(1){background:color-mix(in srgb,var(--p3) 45%,var(--bg));clip-path:polygon(0 0,64% 0,36% 100%,0 100%)}
+.bg i:nth-child(2){background:color-mix(in srgb,var(--p2) 70%,var(--bg));clip-path:polygon(34% 0,80% 0,54% 100%,12% 100%)}
+.bg i:nth-child(3){background:color-mix(in srgb,var(--p1) 80%,var(--bg));clip-path:polygon(62% 0,100% 0,100% 100%,38% 100%)}
+.bg i:nth-child(4){background:color-mix(in srgb,var(--p3) 60%,var(--bg));clip-path:polygon(84% 0,100% 0,100% 100%,66% 100%)}
+body{margin:0;background-color:var(--bg);color:var(--ink);font-family:"IBM Plex Sans KR",system-ui,sans-serif;line-height:1.7;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;line-height:1.25;font-weight:700}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.logo{font-weight:700;font-size:18px;text-decoration:none;letter-spacing:.01em}
+.nav nav a{margin-left:24px;text-decoration:none;color:var(--muted);font-size:15px}
+.nav nav a:hover{color:var(--ink)}
+.hero{padding:88px 0 56px}
+.hero h1{font-size:clamp(44px,9vw,92px);letter-spacing:-.02em}
+.hero p{color:var(--muted);font-size:18px;max-width:30em;margin:20px 0 0}
+.btn{display:inline-block;margin-top:28px;background:var(--accent);color:var(--on-accent);padding:12px 26px;border-radius:4px;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);margin-top:0}
+.layers{display:flex;margin:0 0 24px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.18))}
+.layers div{flex:1;height:96px;padding:14px 16px 14px 34px;font-size:15px;font-weight:500;margin-left:-26px;clip-path:polygon(18px 0,100% 0,calc(100% - 18px) 100%,0 100%)}
+.layers div:first-child{margin-left:0;padding-left:16px;clip-path:polygon(0 0,100% 0,calc(100% - 18px) 100%,0 100%)}
+.layers div:last-child{clip-path:polygon(18px 0,100% 0,100% 100%,0 100%)}
+.layers div:nth-child(1){background:var(--p1)}
+.layers div:nth-child(2){background:var(--p2)}
+.layers div:nth-child(3){background:var(--p3)}
+.layers div:nth-child(4){background:var(--p4);color:var(--on-p4);border-color:var(--p4)}
+section{padding:80px 0;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+
+
+
+
+section h2{font-size:clamp(26px,4vw,34px);margin-bottom:10px}
+.lead{color:var(--muted);max-width:36em;margin:0 0 40px}
+.svc{list-style:none;margin:0;padding:0}
+.svc li{display:grid;grid-template-columns:200px 1fr;gap:8px 32px;padding:20px 0;border-top:1px solid var(--line)}
+.svc li:last-child{border-bottom:1px solid var(--line)}
+.svc h3{font-size:19px}
+.svc p{margin:0;color:var(--muted)}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.cover{position:relative;overflow:hidden;aspect-ratio:16/9;background:var(--p3);border:1px solid var(--line);border-radius:4px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover span{position:relative;width:56px;height:56px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center}
+.cover svg{width:22px;height:22px;margin-left:3px}
+.work h3{font-size:17px;margin-top:12px}
+.work p{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.work .go{display:inline-block;margin-top:6px;font-size:14px;color:var(--accent);font-weight:500}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p{margin:0 0 14px;color:var(--muted)}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{padding:12px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.facts span:first-child{color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+.info dl{display:grid;grid-template-columns:90px 1fr;gap:10px 12px;margin:0}
+.info dt{color:var(--muted)}
+.info dd{margin:0}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+input,select,textarea{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:var(--p1);color:var(--ink)}
+textarea{min-height:120px;resize:vertical}
+.hint{font-size:13px;color:var(--muted);margin:0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.acts .btn{margin-top:0}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:760px){
+  .about,.contact,.row,.svc li{grid-template-columns:1fr}
+  .hero{padding:48px 0 40px}
+  .layers{flex-direction:column}
+  .layers div,.layers div:first-child,.layers div:last-child{margin-left:0;margin-top:-12px;height:76px;padding:24px 16px 10px;clip-path:polygon(0 12px,100% 0,100% 100%,0 100%)}
+  .layers div:first-child{margin-top:0;clip-path:none;padding-top:14px}
+  .nav nav a{margin-left:14px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+ <header class="nav">
+  <a class="logo" href="#top">WEOWNUS studio</a>
+  <nav><a href="#services">작업 분야</a><a href="#works">포트폴리오</a><a href="#about">소개</a><a href="#contact">문의</a></nav>
+ </header>
+ <main id="top">
+  <div class="hero">
+   <h1>WEOWNUS<br>studio</h1>
+   <p>작곡과 작사, 믹싱, 마스터링까지. 음반부터 광고, 영화, 동요까지 한 스튜디오에서 만듭니다.</p>
+   <a class="btn" href="#contact">작업 문의하기</a>
+  </div>
+  <div class="layers" aria-hidden="true"><div>작곡·작사</div><div>믹싱</div><div>마스터링</div><div>폴리·효과음</div></div>
+ </main>
+</div>
+
+<section id="services"><div class="wrap">
+ <h2>작업 분야</h2>
+ <p class="lead">프로젝트에 필요한 단계만 맡기셔도 됩니다.</p>
+ <ul class="svc">
+  <li><h3>상업음반</h3><p>작곡, 작사, 믹싱, 마스터링. 발매 규격에 맞춘 최종 음원까지 납품합니다.</p></li>
+  <li><h3>광고음악</h3><p>제작, 믹싱, 마스터링. 영상 길이와 컷 전환에 맞춘 음악과 납품 규격을 지원합니다.</p></li>
+  <li><h3>아이돌 음원</h3><p>작곡과 작사. 팀 콘셉트와 멤버별 파트에 맞춘 곡을 만듭니다.</p></li>
+  <li><h3>영화음악·사운드</h3><p>영화음악, 폴리 사운드, 효과음 제작과 믹싱, 마스터링.</p></li>
+  <li><h3>동요</h3><p>따라 부르기 쉬운 멜로디와 가사, 편곡과 녹음을 제작합니다.</p></li>
+  <li><h3>개인 레슨</h3><p>작곡, 작사, 믹싱 1:1 레슨. 목표한 곡을 완성하도록 함께합니다.</p></li>
+ </ul>
+</div></section>
+
+<section id="works"><div class="wrap">
+ <h2>포트폴리오</h2>
+ <p class="lead">재생 버튼을 누르면 YouTube에서 작업물을 들을 수 있습니다.</p>
+ <div class="works" id="works-grid"></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+ <h2>스튜디오 소개</h2>
+ <div class="about">
+  <div>
+   <p>WEOWNUS studio는 작곡과 작사에서 믹싱, 마스터링까지 한곳에서 작업하는 음악 제작 스튜디오입니다.</p>
+   <p>한 곡을 만든 사람이 마지막 소리까지 책임지면 곡의 방향이 흔들리지 않습니다. 장르가 달라도 같은 기준으로 작업합니다.</p>
+  </div>
+  <ul class="facts">
+   <li><span>주요 작업</span><span>음반, 광고, 영화, 동요</span></li>
+   <li><span>레슨</span><span>1:1 개인 레슨</span></li>
+   <li><span>위치</span><span>서울 서초구 양재동</span></li>
+   <li><span>운영</span><span>24시간</span></li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <h2>문의</h2>
+ <p class="lead">작업 종류와 일정, 참고할 곡이 있다면 함께 적어 주세요.</p>
+ <div class="contact">
+  <div class="info"><dl>
+   <dt>전화</dt><dd><a href="tel:01088397130">010-8839-7130</a></dd>
+   <dt>주소</dt><dd>서울특별시 서초구 양재동 254-5 지하 1층</dd>
+   <dt>운영 시간</dt><dd>24시간</dd>
+  </dl></div>
+  <form id="f">
+   <div class="row">
+    <label>이름<input id="n" required autocomplete="name"></label>
+    <label>연락처<input id="t" type="tel" required autocomplete="tel" placeholder="010-0000-0000"></label>
+   </div>
+   <label>문의 종류
+    <select id="k"><option>상업음반</option><option>광고음악</option><option>아이돌 음원</option><option>영화음악·사운드</option><option>동요</option><option>개인 레슨</option><option>기타</option></select>
+   </label>
+   <label>문의 내용<textarea id="m" required></textarea></label>
+   <div class="acts"><button class="btn" type="submit">문자로 문의 보내기</button><button class="btn ghost" type="button" id="cp">내용 복사</button></div>
+   <p class="hint" id="h">버튼을 누르면 입력한 내용이 담긴 문자 앱이 열립니다. 열리지 않으면 내용을 복사해 보내 주세요.</p>
+  </form>
+ </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 WEOWNUS studio</div></footer>
+
+<script>
+(function(){
+  var ids=['vH7xSIJ9uuw','pkayNc2VUao','NI64WO9KEu8','WpMitYdh9T8','D-OWuRSlfRg','XGXxT-JYLwA'],titles=['','','','','',''],h='';
+  ids.forEach(function(id,i){
+    var u='https://www.youtube.com/watch?v='+id;
+    h+='<article class="work"><a class="cover" href="'+u+'" target="_blank" rel="noopener" aria-label="작업물 재생 (YouTube)"><img src="https://img.youtube.com/vi/'+id+'/hqdefault.jpg" alt="" loading="lazy"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></a>'+
+       '<h3>'+(titles[i]||'작업물 영상')+'</h3><a class="go" href="'+u+'" target="_blank" rel="noopener">YouTube에서 듣기</a></article>';
+  });
+  document.getElementById('works-grid').innerHTML=h;document.querySelectorAll('#works-grid img').forEach(function(im){im.addEventListener('error',function(){im.remove()})});
+  var n=document.getElementById('n'),t=document.getElementById('t'),k=document.getElementById('k'),m=document.getElementById('m'),hint=document.getElementById('h');
+  function text(){return '[WEOWNUS studio 문의]\n이름: '+n.value+'\n연락처: '+t.value+'\n종류: '+k.value+'\n내용: '+m.value}
+  document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();location.href='sms:01088397130?body='+encodeURIComponent(text())});
+  document.getElementById('cp').addEventListener('click',function(){
+    try{navigator.clipboard.writeText(text()).then(function(){hint.textContent='복사했습니다. 010-8839-7130으로 보내 주세요.'},function(){hint.textContent='복사하지 못했습니다. 내용을 직접 선택해 복사해 주세요.'})}
+    catch(err){hint.textContent='복사하지 못했습니다. 내용을 직접 선택해 복사해 주세요.'}
+  });
+})();
+</script>
+</body>
+</html>
